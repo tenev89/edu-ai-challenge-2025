@@ -1,0 +1,39 @@
+.gitignore
+  s_966b7cf67a2f0c::t_697f58774c9e19 1-5
+"Task 06/enigma.js"
+  s_966b7cf67a2f0c::t_fabd7a5443ca90 92,140-142
+"Task 06/enigma.test.js"
+  s_966b7cf67a2f0c::t_b97fed6b0f7536 3-4
+"Task 07/seabattle.test.js"
+  s_966b7cf67a2f0c::t_d1259773e673c0 21,150-151,352
+"Task 08/README.md"
+  s_966b7cf67a2f0c::t_7d015f65c6eb02 19-21
+"Task 09/.env.example"
+  s_966b7cf67a2f0c::t_8a5cf5d2de7ac1 1-2
+"Task 10/.env.example"
+  s_966b7cf67a2f0c::t_75f59182845bff 1-2
+"Task 11/.env.example"
+  s_966b7cf67a2f0c::t_a323cc920fb8a1 1-2
+package-lock.json
+  s_966b7cf67a2f0c::t_dadfbdccf98d33 1-4426
+package.json
+  s_966b7cf67a2f0c::t_3de85eaf2328b0 1-15
+README.md
+  s_966b7cf67a2f0c::t_02ed71cd436aec 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b77b99250b9ea38c1be5bb0c3517e7d8a4ea2cf1",
+  "prompts": {},
+  "sessions": {
+    "s_966b7cf67a2f0c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9bbfe618-9c48-421c-ba63-1dcc68834638",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Toncho Tenev <142799624+tenev89@users.noreply.github.com>"
+    }
+  }
+}
