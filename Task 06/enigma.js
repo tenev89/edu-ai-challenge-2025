@@ -89,7 +89,7 @@ class Enigma {
       c = this.rotors[i].backward(c);
     }
 
-    // Second plugboard swap (output) - THIS WAS MISSING!
+    // Second plugboard swap (output)
     c = plugboardSwap(c, this.plugboardPairs);
 
     return c;
@@ -137,4 +137,6 @@ function promptEnigma() {
 
 if (require.main === module) {
   promptEnigma();
-} 
+}
+
+module.exports = { Enigma, Rotor, plugboardSwap, alphabet, ROTORS, REFLECTOR, mod };

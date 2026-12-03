@@ -1,0 +1,15 @@
+{
+  "name": "edu-ai-challenge-2025",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted development tasks with unit tests: Enigma bug fix, Sea Battle refactoring and a validation library",
+  "scripts": {
+    "test": "npm run test:enigma && npm run test:seabattle && npm run test:validator",
+    "test:enigma": "node \"Task 06/enigma.test.js\"",
+    "test:seabattle": "node \"Task 07/seabattle.test.js\"",
+    "test:validator": "jest \"Task 08\""
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}

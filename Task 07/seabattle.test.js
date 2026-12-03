@@ -18,7 +18,7 @@ console.log('🧪 Running Sea Battle Unit Tests...\n');
 // Read the seabattle.js file
 let seabattleCode;
 try {
-    seabattleCode = fs.readFileSync('./seabattle.js', 'utf8');
+    seabattleCode = fs.readFileSync(require('path').join(__dirname, 'seabattle.js'), 'utf8');
 } catch (error) {
     console.error('❌ Could not find seabattle.js file');
     process.exit(1);
@@ -147,7 +147,8 @@ test('Board constructor should initialize with correct size and empty grid', () 
     assert.strictEqual(board.grid.length, CONFIG.BOARD_SIZE);
     assert.strictEqual(board.grid[0].length, CONFIG.BOARD_SIZE);
     assert.strictEqual(board.grid[0][0], CONFIG.SYMBOLS.WATER);
-    assert.deepStrictEqual(board.ships, []);
+    // The game runs in a vm context, so its arrays fail deepStrictEqual against []: check the contents instead
+    assert(Array.isArray(board.ships) && board.ships.length === 0);
 });
 
 test('Board.parseLocation() should correctly parse location string', () => {
@@ -348,7 +349,7 @@ test('CPU constructor should initialize with correct properties', () => {
     assert(cpu.board instanceof Board);
     assert(cpu.guesses instanceof Set);
     assert.strictEqual(cpu.mode, 'hunt');
-    assert.deepStrictEqual(cpu.targetQueue, []);
+    assert(Array.isArray(cpu.targetQueue) && cpu.targetQueue.length === 0);
 });
 
 test('CPU.isValidPosition() should validate coordinates correctly', () => {

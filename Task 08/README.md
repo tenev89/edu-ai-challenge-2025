@@ -16,9 +16,9 @@ A robust, type-safe validation library for JavaScript that supports both primiti
 
 ## Installation
 
-```bash
-npm install js-validation-library
-```
+The library is a single file, `validator.js`, with no dependencies. Copy it into your project and require it as shown below.
+
+To run its tests, run `npm install` and then `npm run test:validator` from the repository root.
 
 ## Quick Start
 
